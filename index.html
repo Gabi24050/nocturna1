@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOCTURNA X - Panel Admin</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div> NOCTURNA X </div>
+        <div class="fecha"> Bienvenido | Fecha: <span id="fecha"></span></div>
+    </header>
+
+    <main class="contenedor-principal"> 
+
+        <section class="tarjeta-administracion registro-cliente">
+            <h2 class="titulo-tarjeta">Registrar Cliente VIP</h2>
+            
+            <input type="text" placeholder="Nombre del cliente" id="nombrecliente">
+            <input type="text" placeholder="Tipo de entrada (VIP / General)" id="tipoentrada">
+
+            <button class="btn-primary">Agregar Cliente</button>
+
+            <div class="item-container">
+                <div class="registered-item fila-registro">
+                    <span>Andrés Torres - VIP - Estado: Activo</span>
+                    <div class="item-actions">
+                        <button class="material-icons edit-icon">edit</button>
+                        <button class="material-icons delete-icon">delete</button>
+                        <button class="material-icons refresh-icon">refresh</button>
+                    </div>
+                </div>
+                <div class="registered-item fila-registro">
+                    <span>Lucía Méndez - General - Estado: Retirado</span>
+                    <div class="item-actions">
+                        <span class="material-icons edit-icon">edit</span>
+                        <span class="material-icons delete-icon">delete</span>
+                        <span class="material-icons refresh-icon">refresh</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tarjeta-administracion registro-evento">
+            <h2 class="titulo-tarjeta">Registrar Evento</h2>
+            
+            <input type="text" placeholder="Nombre del evento">
+            <input type="text" placeholder="DJ invitado">
+
+            <button class="btn-primary">Agregar Evento</button>
+
+            <div class="item-container">
+                <div class="registered-item fila-registro">
+                    <span>Noche Electrónica - DJ Max - Estado: Activo</span>
+                    <div class="item-actions">
+                        <span class="material-icons edit-icon">edit</span>
+                        <span class="material-icons delete-icon">delete</span>
+                        <span class="material-icons refresh-icon">refresh</span>
+                    </div>
+                </div>
+                <div class="registered-item fila-registro">
+                    <span>Reggaeton Live - DJ Flow - Estado: Finalizado</span>
+                    <div class="item-actions">
+                        <span class="material-icons edit-icon">edit</span>
+                        <span class="material-icons delete-icon">delete</span>
+                        <span class="material-icons refresh-icon">refresh</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>
